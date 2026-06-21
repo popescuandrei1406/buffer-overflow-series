@@ -1,0 +1,11 @@
+# Ignore compiled ELF binaries
+**/vulnerable
+
+# OS metadata
+.DS_Store
+
+# Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
